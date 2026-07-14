@@ -1,0 +1,80 @@
+<svg viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#1c2030"/>
+      <stop offset="100%" stop-color="#12141c"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <linearGradient id="imggrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5A623"/>
+      <stop offset="50%" stop-color="#F5729B"/>
+      <stop offset="100%" stop-color="#8B7CF6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <g fill="#ffffff" opacity="0.045">
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4"/>
+    </pattern>
+    <rect width="1280" height="640" fill="url(#dots)"/>
+  </g>
+
+  <circle cx="960" cy="260" r="200" fill="#F5729B" opacity="0.08" filter="url(#soft)"/>
+
+  <!-- ===== LEFT: text block ===== -->
+  <text x="80" y="200" fill="#EDEDED" font-size="54" font-weight="700" letter-spacing="-1.5">
+    Type a word.
+  </text>
+  <text x="80" y="264" fill="#EDEDED" font-size="54" font-weight="700" letter-spacing="-1.5">
+    Get a picture.
+  </text>
+
+  <text x="80" y="312" fill="#9AA0AC" font-size="20" font-weight="400">
+    Minimal Telegram text-to-image bot
+  </text>
+
+  <rect x="80" y="344" width="56" height="4" fill="#F5729B" rx="2"/>
+
+  <g font-family="'SFMono-Regular','Menlo',monospace" font-size="15" font-weight="500">
+    <g><rect x="80" y="380" width="66" height="34" rx="8" fill="#1E2230" stroke="#333A4A"/>
+      <text x="113" y="402" fill="#D7DAE0" text-anchor="middle">n8n</text></g>
+    <g><rect x="156" y="380" width="150" height="34" rx="8" fill="#1E2230" stroke="#333A4A"/>
+      <text x="231" y="402" fill="#D7DAE0" text-anchor="middle">FLUX.1-schnell</text></g>
+    <g><rect x="316" y="380" width="120" height="34" rx="8" fill="#1E2230" stroke="#333A4A"/>
+      <text x="376" y="402" fill="#D7DAE0" text-anchor="middle">Telegram API</text></g>
+  </g>
+
+  <g transform="translate(80,452)">
+    <circle cx="7" cy="0" r="6" fill="#8B92A6"/>
+    <text x="26" y="6" fill="#B7BCC6" font-size="17">
+      Three nodes: trigger, model call, reply — the smallest useful loop
+    </text>
+  </g>
+
+  <!-- ===== RIGHT: signature — text bubble resolving directly into an image ===== -->
+  <g transform="translate(760,110)">
+    <rect x="0" y="0" width="220" height="52" rx="16" fill="#242938"/>
+    <text x="22" y="32" fill="#C9CDD6" font-size="16">"a lighthouse at dawn"</text>
+
+    <path d="M 110 52 C 110 96, 110 96, 110 132" stroke="#4A5164" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+
+    <circle cx="110" cy="152" r="22" fill="#1E2230" stroke="#F5729B" stroke-width="2.5"/>
+    <text x="110" y="158" fill="#F5729B" font-size="12" text-anchor="middle" font-weight="700">AI</text>
+
+    <path d="M 110 174 C 110 210, 110 210, 110 246" stroke="#4A5164" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+
+    <!-- generated image placeholder -->
+    <rect x="0" y="248" width="220" height="150" rx="12" fill="url(#imggrad)" opacity="0.85"/>
+    <rect x="0" y="248" width="220" height="150" rx="12" fill="#12141c" opacity="0.35"/>
+    <circle cx="60" cy="310" r="18" fill="#12141c" opacity="0.55"/>
+    <path d="M 20 380 L 80 330 L 130 365 L 175 320 L 220 360 L 220 398 L 20 398 Z" fill="#12141c" opacity="0.55"/>
+  </g>
+
+  <text x="80" y="580" fill="#5C6270" font-size="15" font-family="'SFMono-Regular','Menlo',monospace">
+    text-to-image · fast inference · minimal viable bot
+  </text>
+</svg>
